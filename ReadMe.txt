@@ -1,1 +1,1 @@
-Я люблю Динару!
+I love you Dinara!
